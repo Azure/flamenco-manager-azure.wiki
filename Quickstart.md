@@ -1,3 +1,5 @@
+Get up and running with Flamenco Manager on Azure in less than 20 minutes
+
 * **Blender Cloud project setup**
    * Create a free  [Blender ID account](https://id.blender.org/) 
    * Create an account on  [Blender Cloud](https://cloud.blender.org/)  using Blender ID and purchase a subscription
