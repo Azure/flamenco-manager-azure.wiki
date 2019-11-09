@@ -1,12 +1,11 @@
-Once Flamenco Manager has been deployed, it's possible to create more Batch Pools by editing `flamenco_manager_azure.yaml` and redacting the following section from the file:
+Once Flamenco Manager has been deployed, it is possible to create more Batch Pools by editing `flamenco_manager_azure.yaml` updating the subfields:
 
 ```
 batch:
-  accountID: <do not edit>
   poolID: <poolID>
   vmSize: <vmSize>
   targetDedicatedNodes: 0
   targetLowPriorityNodes: 0
 ```
 
-After that, by running `./flamenco-manager-azure` it will be possible to create a new Batch Pool.
+After that, running `./flamenco-manager-azure` will create a new Batch Pool.
